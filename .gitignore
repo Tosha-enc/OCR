@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Выходные данные OCR (личные данные)
+extracted_ids.json
+debug_renders/
+*.jpg
+*.png
+
+# PDF-файлы (если они содержат персональные данные)
+pdfs/
+*.pdf
+
+# Логи
+*.log
+
+# Шаблон координат (если содержит персональные настройки)
+template.json
