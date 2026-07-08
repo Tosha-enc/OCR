@@ -1,0 +1,56 @@
+[
+  {
+    "source_file": "050810551496-20260701221704298.pdf",
+    "surname": "АРҒЫН",
+    "name": "АЙБАР",
+    "patronymic": "ӘДІЛҰЛЫ",
+    "birth_date": "10.08.2005",
+    "iin": "050810551496",
+    "doc_number": "051052264",
+    "field_confidence": {
+      "surname": 96.0,
+      "name": 96.0,
+      "patronymic": 87.0,
+      "birth_date": 84.5,
+      "iin": 95.0,
+      "doc_number": 94.0
+    },
+    "raw_text_fallback": ""
+  },
+  {
+    "source_file": "060620550477-20260618210417794.pdf",
+    "surname": "БАҚЫТБЕКОВ",
+    "name": "ЕЛНАР",
+    "patronymic": "БАҚЫТБЕКҰЛЫ",
+    "birth_date": "20.06.2006",
+    "iin": "060620550477",
+    "doc_number": "053161236",
+    "field_confidence": {
+      "surname": 91.0,
+      "name": 96.0,
+      "patronymic": 96.0,
+      "birth_date": 65.0,
+      "iin": 96.0,
+      "doc_number": 95.0
+    },
+    "raw_text_fallback": ""
+  },
+  {
+    "source_file": "060718550995-20260707170217521.pdf",
+    "surname": "ДАНИЯРҰЛЫ",
+    "name": "ТАМЕРЛАН",
+    "patronymic": "",
+    "birth_date": "18.07.2006",
+    "iin": "060718550995",
+    "doc_number": "053444224",
+    "field_confidence": {
+      "surname": 96.0,
+      "name": 96.0,
+      "patronymic": 0.0,
+      "birth_date": 69.0,
+      "iin": 96.0,
+      "doc_number": 94.0
+    },
+    "raw_text_fallback": ""
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "surname": {
+    "box": [38, 19, 93, 22],
+    "mode": "text"
+  },
+  "name": {
+    "box": [38, 24, 93, 27.5],
+    "mode": "text"
+  },
+  "patronymic": {
+    "box": [38, 29.5, 93, 32.6],
+    "mode": "text"
+  },
+  "birth_date": {
+    "box": [33, 34.5, 54, 39.5],
+    "mode": "digits_date"
+  },
+  "iin": {
+    "box": [17, 40.7, 40, 43.4],
+    "mode": "digits"
+  },
+  "doc_number": {
+    "box": [71, 48.2, 88, 50.6],
+    "mode": "digits"
+  }
+}
